@@ -10,7 +10,7 @@
   <!-- Visitor Counter & Status Badges -->
   <p align="center">
     <img src="https://img.shields.io/badge/Status-Building%20the%20Future-8E44AD?style=for-the-badge&logo=github" alt="Status" />
-    <img src="https://komarev.com/normal-badge/?username=Aswathykarun&color=purple&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
+    <img src="https://profile-counter.glitch.me/Aswathykarun/count.svg" alt="Profile Views" />
   </p>
 
   <!-- Social Icons with custom styling -->
@@ -112,6 +112,14 @@ Here are some real-time metrics showing my code contributions and statistics.
 
 ---
 
+## 📈 Contribution Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aswathykarun&theme=tokyonight" alt="GitHub Contribution Graph" width="760" />
+</div>
+
+---
+
 ## 🎮 Interactive Dev Quiz
 
 Test your development knowledge! Click on the options to see if you get it right.
@@ -133,14 +141,6 @@ Test your development knowledge! Click on the options to see if you get it right
       <br/>
       ❌ <strong>Incorrect!</strong> Mutating state directly bypasses React's lifecycle and will not trigger a re-render. Always use <code>setState</code> or the updater function from <code>useState</code>.
     </details>
-
----
-
-## 📈 My Contribution Graph
-
-![GitHub Contribution Grid Snake](https://raw.githubusercontent.com/Aswathykarun/Aswathykarun/output/github-contribution-grid-snake.svg)
-
-*(Note: To generate this cool snake animation on your real profile, you can set up a simple GitHub Action. Let me know if you'd like me to provide the action workflow file!)*
 
 ---
 
